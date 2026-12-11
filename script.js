@@ -8,5 +8,7 @@ function daysOfAYear(value){
 		return 366;
 	}else if(value%100==0){
 		return 365;
+	}else{
+		return 365;
 	}
 }
